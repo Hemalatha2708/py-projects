@@ -1,6 +1,6 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    background-color:#fff;
     margin: 20px;
 }
 
@@ -69,8 +69,10 @@ li {
 /* Product card */
 .product-card {
     position: relative;
-    background-color: #fff;
-    border-radius: 8px;
+    background-color:rgba(255, 255, 255, 0.6);
+    backdrop-filter:blur(10px);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
     padding: 15px;
     width: 220px;
     text-align: center;
@@ -158,12 +160,14 @@ li {
     width: 50px;
     padding: 4px;
 }
+
 /* HOME PAGE BACKGROUND */
 .home-background {
     margin: 0;
     padding: 0;
     height: 100vh;
-    background: url("frontend/shop-bg.jpg") no-repeat center center/cover;
+    background: url("/static/images/shop-bg.jpg") no-repeat center center/cover;
+
     position: relative;
     overflow: hidden;
 }
@@ -191,6 +195,7 @@ li {
     text-align: center;
     box-shadow: 0 5px 20px rgba(0,0,0,0.2);
 }
+
 
 .btn {
     padding: 12px 25px;
